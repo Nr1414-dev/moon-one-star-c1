@@ -1,0 +1,2 @@
+NO-GO — gate belum jalan; submitter membalik ke GO setelah kit check + gate.
+Entry lotre atas keputusan eksplisit Hadi 26 Nov 14:46 WIB ("Submit C1 v1 apa adanya"); mock v1 70,00% di bawah bar 75%, top-3 tidak terbukti.
